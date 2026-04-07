@@ -1,0 +1,34 @@
+{
+  "name": "agent-evolution-suite",
+  "version": "1.0.0",
+  "description": "AI 智能体进化套件 - 包含 Hindsight Memory + Self-Evolving Agent",
+  "main": "install.sh",
+  "scripts": {
+    "install": "./install.sh --all",
+    "install:memory": "./install.sh --memory",
+    "install:evolving": "./install.sh --evolving",
+    "uninstall": "./install.sh --uninstall"
+  },
+  "keywords": [
+    "openclaw",
+    "ai-agent",
+    "self-improvement",
+    "memory",
+    "automation",
+    "openclaude"
+  ],
+  "author": "simer11-jing",
+  "license": "MIT",
+  "homepage": "https://github.com/simer11-jing/agent-evolution-suite",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/simer11-jing/agent-evolution-suite.git"
+  },
+  "bugs": {
+    "url": "https://github.com/simer11-jing/agent-evolution-suite/issues"
+  },
+  "dependencies": {
+    "hindsight-memory": "*",
+    "self-evolving-agent": "*"
+  }
+}
